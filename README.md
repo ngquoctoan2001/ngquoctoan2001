@@ -1,28 +1,21 @@
-<img src="assets/banner.webp" width="100%" alt="Nguyễn Quốc Toàn, full-stack developer. Nine colourful 3D modules drop in and assemble into one device.">
+<a href="https://ngquoctoan2001.github.io/portfolio/"><img src="assets/banner.webp" width="100%" alt="Nguyễn Quốc Toàn. Full-stack developer. I built three of the nine systems behind Ginsengfood, and since October 2026 I lead the platform that joins them."></a>
 
-I'm based in Vietnam and work mostly in **C#/.NET, Java/Spring Boot, PostgreSQL and Next.js**. I also lead three developers: I set the tasks, review the code and run the releases.
+<p>
+<a href="https://ngquoctoan2001.github.io/portfolio/"><img src="assets/portfolio.webp" width="49%" alt="Open my 3D portfolio"></a>
+<a href="mailto:ngquoctoan2001@gmail.com"><img src="assets/email.webp" width="49%" align="right" alt="Email me: ngquoctoan2001@gmail.com"></a>
+</p>
 
-## What I built
+<img src="assets/contributions.webp" width="100%" alt="7,381 contributions in the last year, as of 23 December 2026, drawn as a 3D bar for every day">
 
-<table>
-<tr>
-<td width="50%" valign="top"><img src="assets/core.webp" width="100%" alt="3D render: a stock grid and a QR plate"><br><b>Factory operations, stock and traceability.</b> Planning, batch production, two-person quality release, stock and recall. The shop-floor app keeps working offline.<br><sub>.NET 10 · PostgreSQL · Redis · Next.js · PWA</sub></td>
-<td width="50%" valign="top"><img src="assets/ivr.webp" width="100%" alt="3D render: a phone keypad"><br><b>Automated order-confirmation calls.</b> It takes an order, calls the customer in Vietnamese, listens for a key and updates the order.<br><sub>.NET 10 · Asterisk · SIP · Python · ONNX Runtime</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="assets/video.webp" width="100%" alt="3D render: a camera lens"><br><b>A product list in, marketing videos out.</b> AI script, voice, images and editing, with a person approving every video before it is published.<br><sub>.NET 10 · Playwright · Claude · ffmpeg · faster-whisper</sub></td>
-<td width="50%" valign="top"><img src="assets/agents.webp" width="100%" alt="3D render: nine modules assembled"><br><b>My workflow for running many AI agents.</b> One Claude Code session per workstream, file locks, and an independent verifier for risky changes.<br><sub>Claude Code · Python · Git</sub></td>
-</tr>
-</table>
+<img src="assets/facts.webp" width="100%" alt="23,000+ automated tests in the three systems I built. 9 modules on the platform I lead. 3 developers whose work I plan and review.">
 
-The three systems carry more than 23,000 automated tests. Their code is private because it belongs to the company, and I'm happy to walk through the design.
+<p>
+<a href="https://ngquoctoan2001.github.io/portfolio/#core"><img src="assets/core.webp" width="49%" alt="Operational Core. Runs a factory: planning, batches, quality release, stock and recall. Works offline on the shop floor. C#, .NET, PostgreSQL, Redis, Next.js."></a>
+<a href="https://ngquoctoan2001.github.io/portfolio/#ivr"><img src="assets/ivr.webp" width="49%" align="right" alt="IVR. Built to call customers in Vietnamese, hear a key press and confirm or cancel the order. .NET, Asterisk, Python, ONNX Runtime, Grafana."></a>
+</p>
+<p>
+<a href="https://ngquoctoan2001.github.io/portfolio/#video"><img src="assets/video.webp" width="49%" alt="Golden Hour. Turns a product list into marketing videos. A person approves every one before it is published. .NET, Playwright, Claude, ffmpeg, Next.js."></a>
+<a href="https://ngquoctoan2001.github.io/portfolio/#agents"><img src="assets/agents.webp" width="49%" align="right" alt="Project Control. My workflow for running many AI agents: one per workstream, with file locks and independent checks. Claude Code, Python, GitLab."></a>
+</p>
 
-## What I work with
-
-<img src="assets/stack.webp" width="100%" alt="C#, .NET, Java, Spring Boot, TypeScript, Python, React, Next.js, PostgreSQL, Redis, Docker, Linux, GitLab CI, Asterisk, Playwright, Grafana, OpenTelemetry, Claude Code">
-
-## Contact
-
-**[ngquoctoan2001@gmail.com](mailto:ngquoctoan2001@gmail.com)**
-
-<sub>3D models built in Blender and rendered with Three.js. Logos belong to their owners.</sub>
+<img src="assets/stack.webp" width="100%" alt="What I work with: C#, .NET, Java, Spring Boot, TypeScript, Python, React, Next.js, PostgreSQL, Redis, Docker, Linux, GitLab CI, Asterisk, Playwright, Grafana, OpenTelemetry, Claude Code">
